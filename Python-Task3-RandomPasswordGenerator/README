@@ -1,0 +1,36 @@
+Random Password Generator
+
+Hello everyone!
+
+This is my third Python project, a Random Password Generator.
+
+I built this application to generate strong and random passwords based on user preferences. 
+It includes options to choose the password length and the types of characters to include.
+
+While developing this project, I explored secure password generation, GUI development, and clipboard functionality using Python.
+
+ Features
+- Generate random passwords.
+- Choose the password length.
+- Include uppercase and lowercase letters.
+- Include numbers and special symbols.
+- Copy generated passwords to the clipboard.
+- Use secure random generation with Pythonss `secrets` module.
+
+Technologies Used
+- Python
+- Tkinter
+- Secrets
+- String
+- Pyperclip
+
+ What I Learned
+- Generating secure random passwords using Python.
+- Creating GUI applications with Tkinter.
+- Working with Python modules such as `secrets` and `string`.
+- Copying generated text to the clipboard.
+
+This project helped me practise Python concepts and understand how to build a useful desktop application.
+
+Part of my Python Programming Internship at OASIS INFOBYTE (OIBSIP).
+Thankyou!
