@@ -1,0 +1,31 @@
+BMI Calculator
+
+Hello everyone!
+
+This is my second Python project, a BMI Calculator.
+
+I built this application to calculate Body Mass Index (BMI) based on a users age, weight, and height.
+It also provides a graphical interface to make the calculations easier and more interactive.
+
+While developing this project, I explored GUI development, database management, and data visualization using Python.
+ Features
+- Calculate BMI using weight and height.
+- Enter user details such as name and age.
+- Display BMI values and health categories.
+- Save BMI records using an SQLite database.
+- View BMI history.
+- Display graphical information using Matplotlib.
+
+Technologies Used
+- Python
+- Tkinter
+- SQLite3
+- Matplotlib
+- Datetime
+
+
+This project helped me understand how different Python concepts and 
+libraries can work together to build a practical application.
+
+Part of my Python Programming Internship at OASIS INFOBYTE (OIBSIP).
+Thankyou!
