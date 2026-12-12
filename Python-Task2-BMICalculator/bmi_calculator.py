@@ -8,7 +8,6 @@ from matplotlib.figure import Figure
 from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 
 
-# Connect to database and create table
 def connect_db():
 
     con = sqlite3.connect("bmi_records.db")
@@ -31,12 +30,12 @@ def connect_db():
     return con
 
 
-# Calculate BMI
+
 def calculate_bmi(weight, height):
     return weight / (height * height)
 
 
-# Find BMI category
+
 def get_category(bmi):
 
     if bmi < 18.5:
@@ -52,7 +51,6 @@ def get_category(bmi):
         return "Obese"
 
 
-# Calculate BMI and save details
 def save_record():
 
     name = name_entry.get().strip()
@@ -78,11 +76,10 @@ def save_record():
             messagebox.showerror("Error", "Weight and height must be greater than zero.")
             return
 
-        # Calculate BMI and category
         bmi = calculate_bmi(weight, height)
         category = get_category(bmi)
 
-        # Save data in database
+        # Save data 
         con = connect_db()
         cur = con.cursor()
 
@@ -149,7 +146,7 @@ def load_history():
         records = cur.fetchall()
         con.close()
 
-        # Add records to table
+        # Add records 
         for row in records:
             history_table.insert("", tk.END, values=row)
 
@@ -157,7 +154,6 @@ def load_history():
         messagebox.showerror("Database Error", str(e))
 
 
-# Show BMI graph
 def show_chart():
 
     name = name_entry.get().strip()
@@ -284,7 +280,6 @@ height_entry = tk.Entry(form, width=25)
 height_entry.grid(row=3, column=1, padx=10, pady=8)
 
 
-# Calculate button
 calculate_btn = tk.Button(
     root,
     text="Calculate & Save",
@@ -327,7 +322,6 @@ chart_btn = tk.Button(
 chart_btn.grid(row=0, column=1, padx=8)
 
 
-# BMI history table
 history_table = ttk.Treeview(
     root,
     columns=(
@@ -357,5 +351,4 @@ history_table.pack(
 )
 
 
-# Start the application
 root.mainloop()
