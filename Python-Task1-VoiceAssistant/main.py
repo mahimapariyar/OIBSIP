@@ -6,14 +6,13 @@ import webbrowser
 from urllib.parse import quote_plus
 
 
-# Setting up voice assistant
 recognizer = sr.Recognizer()
 engine = pyttsx3.init()
 
 engine.setProperty("rate", 170)
 
 
-# Function to speak
+
 def speak(text):
 
     print("ASSISTANT:", text)
@@ -22,7 +21,7 @@ def speak(text):
     engine.runAndWait()
 
 
-# Function to listen to the user
+
 def listen():
 
     try:
@@ -61,7 +60,6 @@ def listen():
         return ""
 
 
-# Greeting based on current time
 def greet():
 
     hour = datetime.datetime.now().hour
@@ -76,7 +74,7 @@ def greet():
         speak("Good evening!")
 
 
-# Tell current time
+
 def tell_time():
 
     now = datetime.datetime.now()
@@ -85,7 +83,7 @@ def tell_time():
     speak("The current time is " + current_time)
 
 
-# Tell today's date
+
 def tell_date():
 
     today = datetime.datetime.now()
@@ -94,7 +92,7 @@ def tell_date():
     speak("Today's date is " + current_date)
 
 
-# Search something on Google
+# Search on Google
 def search_google(command):
 
     search_text = command.replace("search for", "", 1)
@@ -112,7 +110,6 @@ def search_google(command):
         speak("What would you like me to search for?")
 
 
-# Check and perform user's command
 def process_command(command):
 
     if not command:
@@ -140,7 +137,6 @@ def process_command(command):
     return True
 
 
-# Main program
 def main():
 
     speak("Hi! How can I help you?")
@@ -159,6 +155,5 @@ def main():
         running = process_command(command)
 
 
-# Run the assistant
 if __name__ == "__main__":
     main()
