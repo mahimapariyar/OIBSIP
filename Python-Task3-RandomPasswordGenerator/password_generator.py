@@ -6,7 +6,6 @@ import secrets
 import pyperclip
 
 
-# Character options for password
 uppercase = string.ascii_uppercase
 lowercase = string.ascii_lowercase
 numbers = string.digits
@@ -15,7 +14,6 @@ symbols = string.punctuation
 unwanted_chars = "0O1l"
 
 
-# Function to generate password
 def generate_password():
 
     try:
@@ -141,7 +139,6 @@ root.configure(bg="#f0f4f8")
 root.resizable(False, False)
 
 
-# Heading
 heading = tk.Label(
     root,
     text="RANDOM PASSWORD GENERATOR",
@@ -152,7 +149,6 @@ heading = tk.Label(
 heading.pack(pady=20)
 
 
-# Password length
 length_label = tk.Label(
     root,
     text="Password Length:",
@@ -221,7 +217,6 @@ tk.Checkbutton(
 ).pack(pady=12)
 
 
-# Generate button
 generate_btn = tk.Button(
     root,
     text="Generate Password",
@@ -264,7 +259,6 @@ strength = tk.Label(
 strength.pack(pady=8)
 
 
-# Copy button
 copy_btn = tk.Button(
     root,
     text="Copy to Clipboard",
@@ -314,5 +308,4 @@ clear_btn = tk.Button(
 clear_btn.pack(pady=5)
 
 
-# Keep the window running
 root.mainloop()
